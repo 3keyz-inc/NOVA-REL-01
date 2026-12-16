@@ -15,6 +15,13 @@
 
 ---
 
+## Explore the wider 3KEYZ / NOVA work
+
+- [Collaborator introduction and mathematical examples](COLLABORATOR_README.md) — a wider portfolio overview, with explicit research limitations.
+- [Interactive mathematics and authorization lab](math-lab.html) — download the HTML and open it locally in a browser; GitHub does not execute scripts in its file viewer.
+
+These educational supplements do not change the E0 protocol or establish independent validation.
+
 ## The research question
 
 **Can a system detect unauthorized changes to its recorded history and recover the correct human authorization state after crashes, rollback, concurrency, and migration?**
